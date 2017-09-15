@@ -57,30 +57,29 @@ Using date string and the format string, users are free to convert the string in
 
 The algorithm library is available at maven central.
 
-        <dependency>
-            <groupId>net.rationalminds</groupId>
-            <artifactId>DateParser</artifactId>
-            <version>0.4.0</version>
-        </dependency>
+`        <dependency>`
+            `<groupId>net.rationalminds</groupId>`
+            `<artifactId>DateParser</artifactId>`
+            `<version>0.4.0</version>`
+        `</dependency>`
 
 The sample code to use this is below.
 
- import java.util.List;  
- import net.rationalminds.LocalDateModel;  
- import net.rationalminds.Parser;  
- public class Test {  
-   public static void main(String[] args) throws Exception {  
-        Parser parser=new Parser();  
-        List<LocalDateModel> dates=parser.parse("Identified date :'2015-January-10 18:00:01.704', converted");  
-        System.out.println(dates);  
-   }  
- }  
+` import java.util.List;  `
+ `import net.rationalminds.LocalDateModel;  `
+ `import net.rationalminds.Parser;  `
+ `public class Test {  `
+   `public static void main(String[] args) throws Exception {  `
+        `Parser parser=new Parser();  `
+        `List<LocalDateModel> dates=parser.parse("Identified date :'2015-January-10 18:00:01.704', converted");  `
+        `System.out.println(dates);  `
+   `}  `
+ `}  `
 
 
 Output:
 [LocalDateModel{originalText=2015-january-10 18:00:01.704, dateTimeString=2015-1-10 18:00:01.704, conDateFormat=yyyy-MM-dd HH:mm:ss.SSS, start=18, end=46}]
 
-The complete source is available on GitHub at https://github.com/vbhavsingh/DateParser
 
 Algorithm flow charts are also available as http://draw.io source files.
 
